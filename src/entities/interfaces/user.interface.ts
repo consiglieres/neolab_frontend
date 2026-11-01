@@ -1,8 +1,11 @@
 export interface IUser {
     id: number | string,
-    firstName: string,
-    rule: string,
-    image?: string
+    login: string,
+    fullName: string,
+    role: "student" | "admin",
+    universityGroup: string,
+    proxmoxToken: string,
+    teamName: string
 }
 
 export interface IUserAuthorization {

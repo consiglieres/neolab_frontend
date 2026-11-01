@@ -1,0 +1,15 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 24px;
+    background-color: #17171A;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+@media (max-width: 900px) {
+    .header {
+        padding: 12px 16px;
+    }
+}

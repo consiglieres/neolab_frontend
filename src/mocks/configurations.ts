@@ -1,40 +1,70 @@
-import type {ISample} from "../entities/interfaces/sample.interface.ts";
+import type { IConfiguration } from "../entities/interfaces/configuration.interface";
 
-// Конфигурации золотых стендов для страницы «Конфигурации»
-export const mockConfigurations: ISample[] = [
-    {
-        id: 1,
-        name: "Frontend: React + TypeScript",
-        description: "Базовый стенд для практик по фронтенд-разработке",
-        standsCount: 12,
-        createdAt: "2026-09-01"
-    },
-    {
-        id: 2,
-        name: "Backend: Node.js + PostgreSQL",
-        description: "Стенд для практик по серверной разработке",
-        standsCount: 8,
-        createdAt: "2026-09-10"
-    },
-    {
-        id: 3,
-        name: "DevOps: Docker + CI/CD",
-        description: "Стенд для практик по контейнеризации и автоматизации",
-        standsCount: 5,
-        createdAt: "2026-09-18"
-    },
-    {
-        id: 4,
-        name: "Python: FastAPI",
-        description: "Стенд для практик по разработке API на Python",
-        standsCount: 10,
-        createdAt: "2026-10-02"
-    },
-    {
-        id: 5,
-        name: "Базы данных: PostgreSQL",
-        description: "Стенд для практик по проектированию баз данных",
-        standsCount: 6,
-        createdAt: "2026-08-21"
-    }
+export const mockGoldenStands: IConfiguration[] = [
+  {
+    id: 1,
+    name: "Frontend: React + TypeScript",
+    machines: [
+      {
+        id: 101,
+        name: "frontend-dev-01",
+        interfaces: [
+          { id: "101-ens18", name: "ens18" },
+          { id: "101-ens19", name: "ens19" },
+        ],
+      },
+      {
+        id: 102,
+        name: "frontend-test-01",
+        interfaces: [
+          { id: "102-ens18", name: "ens18" },
+          { id: "102-ens19", name: "ens19" },
+        ],
+      },
+    ],
+  },
+  {
+    id: 2,
+    name: "Backend: Node.js + PostgreSQL",
+    machines: [
+      {
+        id: 201,
+        name: "backend-api-01",
+        interfaces: [
+          { id: "201-ens18", name: "ens18" },
+          { id: "201-ens19", name: "ens19" },
+        ],
+      },
+      {
+        id: 202,
+        name: "backend-db-01",
+        interfaces: [
+          { id: "202-ens18", name: "ens18" },
+          { id: "202-ens20", name: "ens20" },
+        ],
+      },
+    ],
+  },
+  {
+    id: 3,
+    name: "DevOps: Docker + CI/CD",
+    machines: [
+      {
+        id: 301,
+        name: "devops-runner-01",
+        interfaces: [
+          { id: "301-ens18", name: "ens18" },
+          { id: "301-ens19", name: "ens19" },
+        ],
+      },
+      {
+        id: 302,
+        name: "devops-registry-01",
+        interfaces: [
+          { id: "302-ens18", name: "ens18" },
+          { id: "302-ens19", name: "ens19" },
+        ],
+      },
+    ],
+  },
 ];
