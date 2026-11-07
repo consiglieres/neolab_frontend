@@ -1,4 +1,5 @@
 import type { IUser } from "../entities/interfaces/user.interface";
+import type { Teacher } from "../entities/teacher";
 
 export const mockStudents: IUser[] = [
   {
@@ -57,3 +58,9 @@ export const mockAdministrator: IUser = {
   proxmoxToken: "mock-proxmox-token-admin",
   teamName: "",
 };
+
+export const mockTeachers: Teacher[] = [
+  { id: "teacher-1", name: "Александр Сергеевич Иванов" },
+  { id: "teacher-2", name: "Мария Викторовна Петрова" },
+  { id: "teacher-3", name: "Дмитрий Андреевич Смирнов" },
+];

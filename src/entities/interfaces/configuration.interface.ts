@@ -1,5 +1,5 @@
 export interface IConfiguration {
-  id: number | string,
+  id: string,
   name: string,
   machines: IMachine[],
 }

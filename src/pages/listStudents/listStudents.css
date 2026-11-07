@@ -1,0 +1,85 @@
+.list-students {
+  display: grid;
+  gap: 28px;
+}
+
+.list-students__heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.list-students__eyebrow {
+  margin: 0 0 8px;
+  color: #c2185b;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.list-students__heading h1 {
+  margin: 0;
+  color: #1f1f2b;
+  font-size: clamp(26px, 4vw, 36px);
+  line-height: 1.2;
+}
+
+.list-students__description {
+  margin: 10px 0 0;
+  color: #686875;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.finder {
+  width: min(100%, 520px);
+}
+
+.finder__student {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(140px, 180px);
+  gap: 10px;
+}
+
+.finder__input,
+.finder__student select {
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 0 13px;
+  color: #30303b;
+  background-color: #fff;
+  border: 1px solid #dcdce5;
+  border-radius: 10px;
+}
+
+.finder__input::placeholder {
+  color: #92929e;
+}
+
+.finder__input:focus,
+.finder__student select:focus {
+  outline: none;
+  border-color: #c2185b;
+  box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.12);
+}
+
+@media (max-width: 760px) {
+  .list-students__heading {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .finder {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  .finder__student {
+    grid-template-columns: 1fr;
+  }
+}

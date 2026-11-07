@@ -9,7 +9,8 @@
     justify-content: center;
     gap: 32px;
     min-height: 100vh;
-    padding: 48px 24px;
+    min-height: 100svh;
+    padding: clamp(24px, 6vw, 48px) 24px;
     overflow: hidden;
     background:
         radial-gradient(900px 600px at 12% 8%, rgba(229, 0, 121, 0.12), transparent 60%),
@@ -194,6 +195,12 @@
 
     .card__logo {
         font-size: 26px;
+    }
+}
+
+@media (max-width: 360px) {
+    .authorization .card {
+        padding: 24px 16px;
     }
 }
 

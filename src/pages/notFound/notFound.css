@@ -1,0 +1,29 @@
+.not-found {
+  display: grid;
+  min-height: min(60vh, 560px);
+  align-content: center;
+  justify-items: center;
+  padding: 24px;
+  text-align: center;
+}
+
+.not-found__code {
+  margin: 0;
+  color: #c2185b;
+  font-size: clamp(64px, 18vw, 120px);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.not-found h1 {
+  margin: 18px 0 8px;
+  color: #1f1f2b;
+  font-size: clamp(22px, 5vw, 30px);
+}
+
+.not-found p:last-child {
+  max-width: 420px;
+  margin: 0;
+  color: #686875;
+  line-height: 1.6;
+}

@@ -1,9 +1,20 @@
-body, html {
-    margin: 0;
-    padding: 0;
+html {
+    min-width: 320px;
     background-color: #f8f8f8;
 }
 
-a, h1, h2, h3, h4, h5, h6, button, input, span, p, div {
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f8f8f8;
     font-family: Arial, sans-serif;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+button, input, select {
+    font: inherit;
 }

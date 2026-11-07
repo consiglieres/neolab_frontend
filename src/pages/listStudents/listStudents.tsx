@@ -4,6 +4,7 @@ import { Dropdown } from "../../shared/ui/dropdown/dropdown";
 import { List } from "../../widgets/list/list";
 import { mockStudents } from "../../mocks/mock-data";
 import type { IUser } from "../../entities/interfaces/user.interface";
+import "./listStudents.css";
 
 export const ListStudents = (): ReactElement => {
   const students: IUser[] = mockStudents;
@@ -11,10 +12,14 @@ export const ListStudents = (): ReactElement => {
 
   return (
     <section className="list-students">
-      <header>
-        <h1>Список студентов</h1>
+      <div className="list-students__heading">
+        <div>
+          <p className="list-students__eyebrow">Управление обучением</p>
+          <h1>Студенты и группы</h1>
+          <p className="list-students__description">Список участников и их учебных групп</p>
+        </div>
         <div className="finder">
-          <section className="finder__student">
+          <div className="finder__student">
             <Input placeholder="Поиск студента..." type="text"  
             autoComplete="off" className="finder__input" 
             name="studentSearch" />
@@ -24,10 +29,10 @@ export const ListStudents = (): ReactElement => {
             ]}
             value={view} 
             onChange={setView} />
-          </section>
+          </div>
         </div>
 
-      </header>
+      </div>
       <List users={students} view={view} />
     </section>
   )

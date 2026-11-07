@@ -2,23 +2,27 @@
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+    min-height: 100svh;
     background: #f8f8f8;
 }
 
 .main-layout__body {
-    display: flex;
     flex: 1;
-    gap: 24px;
-    min-height: 0;
+    width: min(100% - 48px, 1120px);
+    margin: 0 auto;
 }
 
 .main-layout__content {
-    flex: 1;
     min-width: 0;
+    padding: clamp(24px, 5vw, 56px) 0;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 600px) {
     .main-layout__body {
-        gap: 0;
+        width: min(100% - 32px, 1120px);
+    }
+
+    .main-layout__content {
+        padding: 28px 0 40px;
     }
 }

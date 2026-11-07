@@ -29,7 +29,7 @@ function Authorization(): ReactElement {
         
                     <Button
                         className="authorization__submit"
-                        linkURL="/"
+                        linkURL="/app"
                     >Войти</Button>
                 </form>
             </section>
