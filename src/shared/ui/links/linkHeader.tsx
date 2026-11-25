@@ -9,6 +9,6 @@ interface LinkHeaderProps {
 
 export const LinkHeader = (props: LinkHeaderProps): ReactElement => {
   return (
-    <Link className="linkHeader" to={props.link}>{props.name}</Link>
+    <Link className="header-link" to={props.link}>{props.name}</Link>
   )
 }

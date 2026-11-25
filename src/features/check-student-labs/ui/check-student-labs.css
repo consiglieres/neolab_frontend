@@ -1,0 +1,101 @@
+.check-student-labs,
+.check-student-labs-form {
+  display: grid;
+  gap: 20px;
+}
+
+.check-student-labs-form__field {
+  display: grid;
+  gap: 9px;
+}
+
+.check-student-labs-form__field > label {
+  color: #292936;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.check-student-labs-form__field input,
+.check-student-labs-form__field select {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  color: #30303b;
+  background: #fff;
+  border: 1px solid #dcdce5;
+  border-radius: 10px;
+}
+
+.check-student-labs-form__field input:focus,
+.check-student-labs-form__field select:focus {
+  outline: none;
+  border-color: #c2185b;
+  box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.12);
+}
+
+.check-student-labs-form__field .check-student-labs-form__password-input {
+  padding-right: 48px;
+}
+
+.check-student-labs-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 4px;
+}
+
+.check-student-labs-form__submit {
+  min-height: 48px;
+  padding: 0 20px;
+  color: #fff;
+  background: linear-gradient(90deg, #e50079, #c2185b);
+  border: 0;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.check-student-labs-form__submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.check-student-labs-form__submit:focus-visible {
+  outline: 2px solid #c2185b;
+  outline-offset: 3px;
+}
+
+.check-student-labs__results {
+  display: grid;
+  gap: 12px;
+}
+
+.check-student-labs__results h2,
+.check-student-labs__results h3,
+.check-student-labs__results p {
+  margin: 0;
+}
+
+.check-student-labs__results article {
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+  border: 1px solid #e4e4eb;
+  border-radius: 10px;
+}
+
+.check-student-labs__results pre {
+  overflow: auto;
+  margin: 0;
+  padding: 12px;
+  background: #f8f8fa;
+  border-radius: 8px;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 600px) {
+  .check-student-labs-form__actions,
+  .check-student-labs-form__submit {
+    width: 100%;
+  }
+}

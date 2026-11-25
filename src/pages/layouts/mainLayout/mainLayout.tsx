@@ -1,10 +1,14 @@
 import "./mainLayout.css";
 import {type ReactElement} from "react";
 import {Outlet} from "react-router";
-import { Header } from "../../../widgets/header/header.tsx";
+import { isAuthenticated } from "../../../entities/auth";
+import { Header } from "../../../widgets/header";
+import { Navigate } from "react-router";
 
 export default function MainLayout(): ReactElement {
-
+    if (!isAuthenticated()) {
+        return <Navigate to="/" replace />;
+    }
 
     return (
         <section className="main-layout">

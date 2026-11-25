@@ -1,0 +1,47 @@
+.page-card {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: clamp(22px, 5vw, 40px);
+  background: #fff;
+  border: 1px solid #eaeaf0;
+  border-radius: 20px;
+  box-shadow: 0 16px 44px rgba(31, 31, 43, 0.06);
+}
+
+.page-card__heading {
+  margin-bottom: 32px;
+}
+
+.page-card__eyebrow {
+  margin: 0 0 8px;
+  color: #c2185b;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.page-card__title {
+  margin: 0;
+  color: #1f1f2b;
+  font-size: clamp(26px, 4vw, 34px);
+  line-height: 1.2;
+}
+
+.page-card__description {
+  margin: 12px 0 0;
+  color: #686875;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .page-card {
+    padding: 22px 18px;
+    border-radius: 16px;
+  }
+
+  .page-card__heading {
+    margin-bottom: 26px;
+  }
+}

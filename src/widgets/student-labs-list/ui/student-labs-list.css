@@ -1,0 +1,98 @@
+.student-labs-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 14px;
+}
+
+.student-labs-list__student,
+.student-labs-list__group {
+  min-width: 0;
+  padding: 18px;
+  background: #fff;
+  border: 1px solid #eaeaf0;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(31, 31, 43, 0.04);
+}
+
+.student-labs-list__student {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.student-labs-list__student-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.student-labs-list__student-info h2,
+.student-labs-list__group-title {
+  overflow-wrap: anywhere;
+  margin: 0;
+  color: #252531;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.student-labs-list__student-info p {
+  margin: 5px 0 0;
+  color: #747480;
+  font-size: 14px;
+}
+
+.student-labs-list__student-info h2 a,
+.student-labs-list__record a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.student-labs-list__student-info h2 a:hover,
+.student-labs-list__record a:hover {
+  color: #94124c;
+  text-decoration: underline;
+}
+
+.student-labs-list__student-info .student-labs-list__meta {
+  color: #555562;
+  font-size: 13px;
+}
+
+.student-labs-list__records {
+  display: grid;
+  gap: 0;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.student-labs-list__record {
+  display: grid;
+  gap: 5px;
+  overflow-wrap: anywhere;
+  padding: 11px 0;
+  color: #454550;
+  border-top: 1px solid #eeeef2;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.student-labs-list__record span {
+  color: #747480;
+  font-size: 12px;
+}
+
+.student-labs-list__empty {
+  margin: 0;
+  padding: 24px;
+  color: #686875;
+  text-align: center;
+  background: #fff;
+  border: 1px dashed #dcdce5;
+  border-radius: 14px;
+}
+
+@media (max-width: 480px) {
+  .student-labs-list {
+    grid-template-columns: 1fr;
+  }
+}

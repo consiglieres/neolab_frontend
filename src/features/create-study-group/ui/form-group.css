@@ -1,0 +1,134 @@
+.create-study-group {
+  display: grid;
+  gap: 24px;
+}
+
+.create-study-group-form {
+  display: grid;
+  gap: 20px;
+}
+
+.create-study-group-form__field {
+  display: grid;
+  gap: 9px;
+}
+
+.create-study-group-form__field label {
+  color: #292936;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.create-study-group-form__field input[type="file"],
+.create-study-group-form__field input[type="text"],
+.create-study-group-form__field textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  color: #30303b;
+  background: #fff;
+  border: 1px solid #dcdce5;
+  border-radius: 10px;
+}
+
+.create-study-group-form__field input[type="file"] {
+  padding: 7px;
+}
+
+.create-study-group-form__field input[type="file"]::file-selector-button {
+  min-height: 32px;
+  margin-right: 12px;
+  padding: 0 12px;
+  color: #7d1749;
+  background: #fbedf4;
+  border: 0;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.create-study-group-form__field input:focus,
+.create-study-group-form__field textarea:focus {
+  outline: none;
+  border-color: #c2185b;
+  box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.12);
+}
+
+.create-study-group-form__field textarea {
+  resize: vertical;
+  font: inherit;
+}
+
+.create-study-group-form__teacher {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+}
+
+.create-study-group-form__teacher button {
+  padding: 0 14px;
+  color: #fff;
+  background: #c2185b;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.create-study-group-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 4px;
+}
+
+.create-study-group-form__submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 20px;
+  color: #fff;
+  background: linear-gradient(90deg, #e50079, #c2185b);
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.create-study-group-form__submit:disabled,
+.create-study-group-form__teacher button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.create-study-group-form__submit:focus-visible,
+.create-study-group-form__teacher button:focus-visible {
+  outline: 2px solid #c2185b;
+  outline-offset: 3px;
+}
+
+.create-study-group__result {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  color: #276749;
+  background: #f0fff4;
+  border: 1px solid #c6f6d5;
+  border-radius: 10px;
+}
+
+.create-study-group__result-title,
+.create-study-group__result p,
+.create-study-group__result ul {
+  margin: 0;
+}
+
+.create-study-group__result ul {
+  padding-left: 20px;
+}
+
+@media (max-width: 600px) {
+  .create-study-group-form__actions,
+  .create-study-group-form__submit {
+    width: 100%;
+  }
+}

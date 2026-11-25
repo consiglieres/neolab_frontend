@@ -1,4 +1,5 @@
 import type { ReactElement } from "react";
+import "./dropdowninput.css";
 
 interface DropdownInputProps {
   placeholder: string;
@@ -24,8 +25,9 @@ export const DropdownInput = ({
   );
 
   return (
-    <section>
+    <div className="dropdown-input">
       <input
+        className="dropdown-input__search"
         type="text"
         placeholder={placeholder}
         value={searchValue}
@@ -36,10 +38,11 @@ export const DropdownInput = ({
       />
 
       {!disabled && (
-        <div>
+        <div className="dropdown-input__options">
           {filteredOptions.length > 0 ? (
             filteredOptions.map((option) => (
               <button
+                className="dropdown-input__option"
                 type="button"
                 key={option.value}
                 onClick={() => onChange(option.value)}
@@ -49,10 +52,10 @@ export const DropdownInput = ({
               </button>
             ))
           ) : (
-            <p>Совпадений не найдено</p>
+            <p className="dropdown-input__empty">Совпадений не найдено</p>
           )}
         </div>
       )}
-    </section>
+    </div>
   );
 };

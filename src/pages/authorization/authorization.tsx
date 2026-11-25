@@ -1,40 +1,14 @@
-import "./authorization.css"
-import {type ReactElement} from "react";
-import {Button} from "../../shared/ui/buttons/button";
-import { Input } from "../../shared/ui/inputs/input";
+import type { ReactElement } from "react";
+import { AuthorizationForm } from "../../features/login";
+import "./authorization.css";
 
-
-const LOGO_SRC: string = "";
-
-function Authorization(): ReactElement {
-
-    return(
-        <section className="authorization">
-            {LOGO_SRC ? <img src={LOGO_SRC} alt="urfu_logo"/> : null}
-            <section className="card">
-                <h4 className="card__logo">Webmo<b className="latter">X</b></h4>
-                <form className="form"> 
-                    <Input className="form__input login"
-                           type="text"
-                           placeholder="Логин"
-                           name="login"
-                           autoComplete="username"
-                    />
-                    <Input className="form__input password"
-                           type="password"
-                           placeholder="Пароль"
-                           name="password"
-                           autoComplete="current-password"
-                    />
-        
-                    <Button
-                        className="authorization__submit"
-                        linkURL="/app"
-                    >Войти</Button>
-                </form>
-            </section>
-        </section>
-    )
+export default function Authorization(): ReactElement {
+  return (
+    <main className="login-page">
+      <section className="login-page__card">
+        <h1 className="login-page__brand">Neo<b className="login-page__accent">Lab</b></h1>
+        <AuthorizationForm />
+      </section>
+    </main>
+  );
 }
-
-export default Authorization;

@@ -66,6 +66,42 @@
   box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.12);
 }
 
+.list-students__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.list-students__status {
+  margin: 0;
+  color: #686875;
+}
+
+.list-students__add {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.list-students__add {
+  color: #fff;
+  background: linear-gradient(90deg, #e50079, #c2185b);
+}
+
+.list-students__add:focus-visible {
+  outline: 2px solid #c2185b;
+  outline-offset: 3px;
+}
+
 @media (max-width: 760px) {
   .list-students__heading {
     align-items: stretch;
@@ -76,10 +112,19 @@
   .finder {
     width: 100%;
   }
+
+  .list-students__actions {
+    justify-content: stretch;
+  }
 }
 
 @media (max-width: 420px) {
   .finder__student {
     grid-template-columns: 1fr;
+  }
+
+  .list-students__actions,
+  .list-students__add {
+    width: 100%;
   }
 }

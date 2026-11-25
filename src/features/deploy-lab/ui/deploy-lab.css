@@ -1,0 +1,114 @@
+.deploy-lab {
+  display: grid;
+  gap: 28px;
+}
+
+.deploy-lab-form {
+  display: grid;
+  gap: 20px;
+}
+
+.deploy-lab-form__field {
+  display: grid;
+  gap: 9px;
+}
+
+.deploy-lab-form__field label {
+  color: #292936;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.deploy-lab-form__field select {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  color: #30303b;
+  background: #fff;
+  border: 1px solid #dcdce5;
+  border-radius: 10px;
+}
+
+.deploy-lab-form__field select:focus-visible {
+  outline: none;
+  border-color: #c2185b;
+  box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.12);
+}
+
+.deploy-lab__hint {
+  margin: 0;
+  color: #777783;
+  font-size: 13px;
+}
+
+.deploy-lab-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 4px;
+}
+
+.deploy-lab-form__submit {
+  min-height: 48px;
+  padding: 0 20px;
+  color: #fff;
+  background: linear-gradient(90deg, #e50079, #c2185b);
+  border: 0;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.deploy-lab-form__submit:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.deploy-lab-form__submit:active:not(:disabled) {
+  transform: scale(0.99);
+}
+
+.deploy-lab-form__submit:focus-visible {
+  outline: 2px solid #c2185b;
+  outline-offset: 3px;
+}
+
+.deploy-lab-form__submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.deploy-lab__operation {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  color: #276749;
+  background: #f0fff4;
+  border: 1px solid #c6f6d5;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.deploy-lab__operation h2,
+.deploy-lab__operation p,
+.deploy-lab__operation ul {
+  margin: 0;
+}
+
+.deploy-lab__operation ul {
+  padding-left: 20px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .deploy-lab-form__submit {
+    transition: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .deploy-lab-form__actions,
+  .deploy-lab-form__submit {
+    width: 100%;
+  }
+}

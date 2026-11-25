@@ -9,6 +9,29 @@
     border-bottom: 1px solid #303036;
 }
 
+.header__nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.header__logout {
+    min-height: 38px;
+    padding: 0 12px;
+    color: #fff;
+    background: transparent;
+    border: 1px solid #777;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.header__logout:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
 @media (max-width: 600px) {
     .header {
         align-items: flex-start;
@@ -22,7 +45,14 @@
         font-size: 24px;
     }
 
-    .header .linkHeader {
+    .header__nav {
+        width: 100%;
+        justify-content: stretch;
+    }
+
+    .header .header-link,
+    .header__logout {
+        flex: 1 1 100%;
         width: 100%;
         min-height: 44px;
         padding: 10px 12px;

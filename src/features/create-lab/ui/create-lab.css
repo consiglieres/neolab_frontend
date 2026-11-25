@@ -1,0 +1,128 @@
+.create-lab,
+.create-lab-form {
+  display: grid;
+  gap: 20px;
+}
+
+.create-lab-form__field {
+  display: grid;
+  gap: 9px;
+}
+
+.create-lab-form__field > label,
+.create-lab-form__machines h2 {
+  color: #292936;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.create-lab-form__field select,
+.create-lab-form__field input[type="text"] {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  color: #30303b;
+  background: #fff;
+  border: 1px solid #dcdce5;
+  border-radius: 10px;
+}
+
+.create-lab-form__field select:focus,
+.create-lab-form__field input[type="text"]:focus,
+.create-lab-form__checkbox input:focus-visible {
+  outline: none;
+  border-color: #c2185b;
+  box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.12);
+}
+
+.create-lab-form__machines {
+  display: grid;
+  gap: 12px;
+}
+
+.create-lab-form__machines h2 {
+  margin: 0;
+}
+
+.create-lab-form__checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #30303b;
+  cursor: pointer;
+}
+
+.create-lab-form__checkbox input {
+  width: 18px;
+  height: 18px;
+  accent-color: #c2185b;
+}
+
+.create-lab-form__template {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #e4e4eb;
+  border-radius: 10px;
+}
+
+.create-lab-form__net {
+  margin-left: 24px;
+  color: #686875;
+  font-size: 13px;
+}
+
+.create-lab-form__empty {
+  margin: 0;
+  color: #777783;
+  font-size: 14px;
+}
+
+.create-lab-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 4px;
+}
+
+.create-lab-form__submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 20px;
+  color: #fff;
+  background: linear-gradient(90deg, #e50079, #c2185b);
+  border: 0;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.create-lab-form__submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.create-lab-form__submit:focus-visible {
+  outline: 2px solid #c2185b;
+  outline-offset: 3px;
+}
+
+.create-lab__confirmation {
+  margin: 0;
+  padding: 14px 16px;
+  color: #276749;
+  background: #f0fff4;
+  border: 1px solid #c6f6d5;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .create-lab-form__actions,
+  .create-lab-form__submit {
+    width: 100%;
+  }
+}

@@ -1,32 +1,36 @@
-# React + TypeScript + Vite
+# NeoLab
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Клиент для API управления учебными лабораториями: авторизация, преподаватели и группы, лаборатории и пулы, развертывание, проверки и результаты студентов.
 
-Currently, two official plugins are available:
+## Структура
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- `src/app` — точка входа приложения, маршрутизация и глобальные стили.
+- `src/pages` — страницы маршрутов, которые композируют фичи и виджеты.
+- `src/widgets` — самостоятельные крупные блоки интерфейса.
+- `src/features` — пользовательские сценарии: вход, создание группы и лаборатории, развертывание и проверки.
+- `src/entities` — модели и API по доменам (`auth`, `teacher`, `group`, `student`, `lab`, `pool`, `operation`); внешний код импортирует их через `index.ts`.
+- `src/shared` — общий HTTP-клиент и UI-примитивы без бизнес-логики.
 
-## React Compiler
+Стили компонентов используют BEM: имя блока изолировано от соседних страниц и фич.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Запуск
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```sh
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Для API на другом origin укажите URL сервера при запуске или в локальном `.env`:
+
+```sh
+VITE_API_BASE_URL=https://api.example.com
+```
+
+Клиент добавляет к этому адресу `/api/v1` и отправляет токен авторизации как `Bearer` для защищенных запросов. Если переменная не задана, используется текущий origin.
+
+## Проверки
+
+```sh
+npm run build
+npm run lint
+```

@@ -1,0 +1,17 @@
+.feedback-message {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.feedback-message--error {
+  color: #c2185b;
+}
+
+.feedback-message--success {
+  color: #276749;
+}
+
+.feedback-message--info {
+  color: #686875;
+}
