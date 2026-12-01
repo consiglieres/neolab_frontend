@@ -43,7 +43,7 @@ export const CreateStudyGroupForm = (): ReactElement => {
   }, []);
 
   const options = teachers.map((teacher) => ({
-    value: teacher.login ?? teacher.teacherId,
+    value: teacher.teacherId,
     label: teacher.fullName,
   }));
 
@@ -52,12 +52,12 @@ export const CreateStudyGroupForm = (): ReactElement => {
     setSelectedTeacher("");
   };
 
-  const handleTeacherSelect = (teacherLogin: string): void => {
+  const handleTeacherSelect = (teacherId: string): void => {
     const teacher = teachers.find(
-      (item) => (item.login ?? item.teacherId) === teacherLogin,
+      (item) => item.teacherId === teacherId,
     );
-    setSelectedTeacher(teacherLogin);
-    setTeacherLogin(teacher?.login ?? "");
+    setSelectedTeacher(teacherId);
+    setTeacherLogin(teacher?.teacherId ?? "");
     setTeacherSearch(teacher?.fullName ?? "");
   };
 
@@ -66,8 +66,8 @@ export const CreateStudyGroupForm = (): ReactElement => {
     try {
       const teacher = await createTeacher(newTeacherName.trim());
       setTeachers((current) => [...current, teacher]);
-      setSelectedTeacher(teacher.login ?? teacher.teacherId);
-      setTeacherLogin(teacher.login ?? teacher.teacherId);
+      setSelectedTeacher(teacher.teacherId);
+      setTeacherLogin(teacher.teacherId);
       setTeacherSearch(teacher.fullName);
       setTeacherCredentials(teacher);
       setNewTeacherName("");
@@ -151,7 +151,7 @@ export const CreateStudyGroupForm = (): ReactElement => {
           onChange={handleTeacherSelect}
         />
         <div className="create-study-group-form__field">
-          <label htmlFor="teacher-login">Логин преподавателя для API</label>
+          <label htmlFor="teacher-login">Идентификатор преподавателя для API</label>
           <input
             id="teacher-login"
             type="text"
@@ -162,7 +162,7 @@ export const CreateStudyGroupForm = (): ReactElement => {
             }}
             required
           />
-          <p>Если в списке указан только ID, введите логин из учетных данных преподавателя или создайте преподавателя ниже.</p>
+          <p>Укажите teacherId (например, ivanov-ii), а не логин Proxmox с суффиксом @pve.</p>
         </div>
         <div className="create-study-group-form__field">
           <label htmlFor="new-teacher-name">Создать преподавателя</label>
